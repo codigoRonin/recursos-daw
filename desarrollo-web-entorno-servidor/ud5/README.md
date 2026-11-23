@@ -2,6 +2,8 @@
 
 La UD5 reorganiza la web del **Club de Montaña Os Ibones** que terminaste en la UD4. Casi todo lo escribes tú en la unidad, y está impreso entero en los apuntes. La carpeta `partida/` trae solo los cinco ficheros que no se imprimen o que ya conoces. El club y sus datos son **ficticios**.
 
+**Cuaderno de prácticas.** La carpeta `practicas-clase/` contiene los ficheros de partida de las prácticas de clase de la UD5 (no evaluables), una carpeta por práctica (`cp5-1`, `cp5-2`…) con su `README.md`. Trabajan sobre otro caso, la Asociación de Huertos del Soto, y no se copian a tu carpeta `ud5/`.
+
 ## Qué copiar a tu carpeta `ud5/`
 
 Copia el contenido de `partida/` a `ud5/`, respetando las carpetas:
