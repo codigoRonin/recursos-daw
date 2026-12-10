@@ -1,0 +1,10 @@
+{
+  "estado": 401,
+  "cuerpo": {
+    "error": {
+      "message": "La clave no es válida.",
+      "type": "clave_no_valida",
+      "code": 401
+    }
+  }
+}

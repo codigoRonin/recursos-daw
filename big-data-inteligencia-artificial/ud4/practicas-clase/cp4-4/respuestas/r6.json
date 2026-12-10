@@ -1,0 +1,27 @@
+{
+  "estado": 200,
+  "cuerpo": {
+    "id": "pruebas-000004",
+    "object": "chat.completion",
+    "model": "pruebas-mini",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Servidor de pruebas: no sé hacer esa tarea. Sé clasificar, dar una prioridad y escribir un titular si las instrucciones de sistema lo piden.",
+          "reasoning": "No reconozco la tarea en las instrucciones de sistema."
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 17,
+      "completion_tokens": 38,
+      "total_tokens": 55,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10
+      }
+    }
+  }
+}

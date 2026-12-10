@@ -1,0 +1,61 @@
+anuncio_id,fecha,tipo,localidad,texto,contacto
+ANU-001,2026-09-28,oferta,Ejea de los Caballeros,Tengo tiempo y puedo compartir viaje a Ejea los lunes a primera hora. Cualquier día menos el fin de semana.,vecino50@example.org
+ANU-002,2026-09-23,oferta,Biota,"Puedo acompañar a hacer trámites al ayuntamiento. Me adapto al horario. Escribid a maruja80@example.org, soy Maruja Navascués.",vecino34@example.org
+ANU-003,2026-11-04,oferta,Tauste,"Me ofrezco para conversación en inglés una hora a la semana. Preguntad por Pilarín Sanz de Larrea, teléfono 600 555 018.",vecino33@example.org
+ANU-004,2026-11-14,oferta,Ejea de los Caballeros,Me ofrezco para compartir viaje a Ejea los lunes a primera hora. Mejor por las tardes.,vecino31@example.org
+ANU-005,2026-10-28,oferta,Sos del Rey Católico,"Me ofrezco para conversación en inglés una hora a la semana. Me adapto al horario. Escribid a ramiro63@example.org, soy Ramiro Ezquerra.",vecino77@example.org
+ANU-006,2026-11-17,petición,Sádaba,"Busco que alguien me pode los frutales, que yo ya no subo a la escalera. Cualquier día menos el fin de semana. Escribid a pilarin58@example.org, soy Pilarín Lacasta.",vecino15@example.org
+ANU-007,2026-11-25,petición,Biota,Me vendría bien que alguien se quede con mi padre dos mañanas mientras voy al médico.,vecino29@example.org
+ANU-008,2026-09-16,oferta,Luna,"Tengo tiempo y puedo plantero de tomate y pimiento de casa, y enseñar a ponerlo. Tengo dos horas a la semana. Preguntad por Jacinto Sanz de Larrea, teléfono 600 555 099.",vecino74@example.org
+ANU-009,2026-11-04,oferta,Uncastillo,Ofrezco reparar bicicletas y cambiar cubiertas. Me adapto al horario.,vecino03@example.org
+ANU-010,2026-10-10,oferta,Erla,"Puedo arreglar persianas, grifos que gotean y enchufes.",vecino67@example.org
+ANU-011,2026-11-09,petición,Castejón de Valdejasa,"Busco ayuda para montar un armario y colgar dos estanterías. A cambio de horas, claro. Preguntad por Fermín Navascués, teléfono 600 555 091.",vecino65@example.org
+ANU-012,2026-09-05,oferta,Erla,"Ofrezco acompañar a una persona mayor a pasear por las tardes. A cambio de horas, claro. Preguntad por Blas Lacasta, teléfono 600 555 038.",vecino12@example.org
+ANU-013,2026-09-29,oferta,Biota,"Ofrezco ayudar a rellenar solicitudes de ayudas y becas. A cambio de horas, claro. Preguntad por Fermín Lacasta, teléfono 600 555 087.",vecino19@example.org
+ANU-014,2026-09-17,petición,Ejea de los Caballeros,Pido arreglar la valla del huerto y la caseta de las herramientas. Tengo dos horas a la semana.,vecino46@example.org
+ANU-015,2026-10-27,oferta,Luna,Ofrezco acompañar a hacer trámites al ayuntamiento. Solo en mi localidad.,vecino01@example.org
+ANU-016,2026-09-06,oferta,Luna,Puedo ayudar a regar y a quitar hierbas del huerto en verano.,vecino70@example.org
+ANU-017,2026-10-04,petición,Castejón de Valdejasa,"Pido que me enseñen a pedir cita para renovar el carné. Mejor por las tardes. Preguntad por Angelines Lacasta, teléfono 600 555 089.",vecino19@example.org
+ANU-018,2026-09-29,oferta,Tauste,"Me ofrezco para enseñar a hacer la declaración de la renta por internet. Escribid a anselmo11@example.org, soy Anselmo Navascués.",vecino70@example.org
+ANU-019,2026-09-16,petición,Uncastillo,"Busco ayuda con la furgoneta para bajar unos muebles al punto limpio. A cambio de horas, claro.",vecino40@example.org
+ANU-020,2026-10-02,petición,Ejea de los Caballeros,"Pido que me acerquen al mercado de los jueves, que no tengo coche. Tengo dos horas a la semana.",vecino12@example.org
+ANU-021,2026-10-14,petición,Biota,"Busco manos para recoger las almendras a finales de septiembre. Me adapto al horario. Escribid a pilarin19@example.org, soy Pilarín Longás.",vecino26@example.org
+ANU-022,2026-10-13,oferta,Tauste,"Me ofrezco para cuidar al perro de quien se vaya unos días fuera. Solo en mi localidad. Preguntad por Trini Burillo, teléfono 600 555 039.",vecino45@example.org
+ANU-023,2026-10-01,petición,Sos del Rey Católico,"Busco compañía para mi tía, que vive sola y casi no sale. Tengo dos horas a la semana. Escribid a maruja92@example.org, soy Maruja Lacasta.",vecino32@example.org
+ANU-024,2026-09-26,petición,Sádaba,"Busco que alguien se quede con mi padre dos mañanas mientras voy al médico. Me adapto al horario. Escribid a charo11@example.org, soy Charo Ezquerra.",vecino49@example.org
+ANU-025,2026-09-21,petición,Ejea de los Caballeros,"Pido que me enseñen a usar el móvil para pedir cita en el médico. A cambio de horas, claro.",vecino37@example.org
+ANU-026,2026-10-05,oferta,Biota,"Puedo coser bajos, cremalleras y botones. Me adapto al horario. Preguntad por Fermín Sanz de Larrea, teléfono 600 555 092.",vecino58@example.org
+ANU-027,2026-11-12,petición,Sos del Rey Católico,Me vendría bien arreglar la valla del huerto y la caseta de las herramientas.,vecino73@example.org
+ANU-028,2026-10-05,petición,Uncastillo,Busco ayuda para pedir el certificado digital. Tengo dos horas a la semana.,vecino42@example.org
+ANU-029,2026-10-15,petición,Tauste,Busco que me enseñen a usar el móvil para pedir cita en el médico. Solo en mi localidad.,vecino44@example.org
+ANU-030,2026-11-26,oferta,Castejón de Valdejasa,"Me ofrezco para plantero de tomate y pimiento de casa, y enseñar a ponerlo. A cambio de horas, claro.",vecino20@example.org
+ANU-031,2026-09-04,oferta,Luna,Ofrezco llevar en coche a quien tenga que ir al hospital de Zaragoza. Mejor por las tardes.,vecino79@example.org
+ANU-032,2026-09-30,oferta,Sos del Rey Católico,"Me ofrezco para llevar en coche a quien tenga que ir al hospital de Zaragoza. Cualquier día menos el fin de semana. Preguntad por Angelines Navascués, teléfono 600 555 080.",vecino04@example.org
+ANU-033,2026-09-22,petición,Biota,"Necesito que alguien me pode los frutales, que yo ya no subo a la escalera. Cualquier día menos el fin de semana.",vecino31@example.org
+ANU-034,2026-09-04,oferta,Ejea de los Caballeros,Tengo tiempo y puedo recoger a dos críos del colegio y darles la merienda. Tengo dos horas a la semana.,vecino54@example.org
+ANU-035,2026-10-17,petición,Ejea de los Caballeros,Me vendría bien llevar a mi madre al médico el martes por la mañana. Mejor por las tardes.,vecino30@example.org
+ANU-036,2026-11-06,petición,Sádaba,Pido que me expliquen una carta del banco que no entiendo. Mejor por las tardes.,vecino24@example.org
+ANU-037,2026-09-07,oferta,Erla,Ofrezco recoger a dos críos del colegio y darles la merienda.,vecino44@example.org
+ANU-038,2026-10-23,oferta,Uncastillo,"Tengo tiempo y puedo ayudar a rellenar solicitudes de ayudas y becas. A cambio de horas, claro.",vecino05@example.org
+ANU-039,2026-09-17,oferta,Uncastillo,"Ofrezco acompañar a una persona mayor a pasear por las tardes. A cambio de horas, claro.",vecino46@example.org
+ANU-040,2026-11-02,oferta,Sos del Rey Católico,"Me ofrezco para enseñar a hacer la declaración de la renta por internet. Tengo dos horas a la semana. Preguntad por Pilarín Ezquerra, teléfono 600 555 024.",vecino36@example.org
+ANU-041,2026-10-19,petición,Biota,"Pido compañía para mi tía, que vive sola y casi no sale. Cualquier día menos el fin de semana.",vecino57@example.org
+ANU-042,2026-10-13,oferta,Castejón de Valdejasa,"Tengo tiempo y puedo coser bajos, cremalleras y botones.",vecino49@example.org
+ANU-043,2026-09-06,oferta,Tauste,Puedo clases de repaso de matemáticas para la ESO.,vecino71@example.org
+ANU-044,2026-09-08,oferta,Uncastillo,Me ofrezco para clases de repaso de matemáticas para la ESO. Tengo dos horas a la semana.,vecino71@example.org
+ANU-045,2026-10-07,oferta,Sos del Rey Católico,"Me ofrezco para arreglar persianas, grifos que gotean y enchufes. Mejor por las tardes.",vecino66@example.org
+ANU-046,2026-10-05,petición,Ejea de los Caballeros,Me vendría bien ayuda con la furgoneta para bajar unos muebles al punto limpio. Solo en mi localidad.,vecino42@example.org
+ANU-047,2026-09-07,petición,Biota,"Busco ayuda para pedir el certificado digital. Cualquier día menos el fin de semana. Escribid a trini39@example.org, soy Trini Burillo.",vecino24@example.org
+ANU-048,2026-10-28,petición,Luna,"Me vendría bien ayuda para montar un armario y colgar dos estanterías. Cualquier día menos el fin de semana. Escribid a nieves82@example.org, soy Nieves Sanz de Larrea.",vecino03@example.org
+ANU-049,2026-10-30,petición,Biota,Pido llevar a mi madre al médico el martes por la mañana. Me adapto al horario.,vecino34@example.org
+ANU-050,2026-10-09,petición,Sos del Rey Católico,"Pido que me enseñen a pedir cita para renovar el carné. Tengo dos horas a la semana. Escribid a pilarin61@example.org, soy Pilarín Ezquerra.",vecino79@example.org
+ANU-051,2026-10-13,oferta,Sádaba,Tengo tiempo y puedo ayudar a regar y a quitar hierbas del huerto en verano. Me adapto al horario.,vecino69@example.org
+ANU-052,2026-11-28,petición,Luna,"Pido que me acerquen al mercado de los jueves, que no tengo coche. A cambio de horas, claro.",vecino03@example.org
+ANU-053,2026-10-15,petición,Castejón de Valdejasa,"Necesito clases de guitarra para empezar desde cero. Cualquier día menos el fin de semana. Preguntad por Blas Ezquerra, teléfono 600 555 013.",vecino06@example.org
+ANU-054,2026-10-10,petición,Tauste,"Busco que alguien mire la caldera, que hace ruido al encender. Solo en mi localidad. Escribid a fermin65@example.org, soy Fermín Ezquerra.",vecino06@example.org
+ANU-055,2026-09-22,oferta,Luna,"Puedo reparar bicicletas y cambiar cubiertas. Cualquier día menos el fin de semana. Preguntad por Goyo Sanz de Larrea, teléfono 600 555 018.",vecino60@example.org
+ANU-056,2026-10-02,petición,Sádaba,Busco clases de guitarra para empezar desde cero. Cualquier día menos el fin de semana.,vecino06@example.org
+ANU-057,2026-09-17,oferta,Biota,"Ofrezco cuidar al perro de quien se vaya unos días fuera. Solo en mi localidad. Preguntad por Ramiro Longás, teléfono 600 555 039.",vecino28@example.org
+ANU-058,2026-10-01,petición,Ejea de los Caballeros,Busco manos para recoger las almendras a finales de septiembre.,vecino46@example.org
+ANU-059,2026-11-25,petición,Tauste,"Me vendría bien que me expliquen una carta del banco que no entiendo. Solo en mi localidad. Escribid a charo92@example.org, soy Charo Ezquerra.",vecino54@example.org
+ANU-060,2026-10-10,petición,Ejea de los Caballeros,"Pido que alguien mire la caldera, que hace ruido al encender. Mejor por las tardes. Escribid a angelines14@example.org, soy Angelines Longás.",vecino73@example.org

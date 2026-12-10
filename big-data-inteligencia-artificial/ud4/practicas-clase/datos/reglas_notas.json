@@ -1,0 +1,57 @@
+{
+  "etiquetas": [
+    "bandada",
+    "nido",
+    "molestia",
+    "mortandad",
+    "rareza"
+  ],
+  "pruebas-mini": {
+    "bandada": [
+      "bandada",
+      "grupo"
+    ],
+    "nido": [
+      "nido"
+    ],
+    "molestia": [
+      "perros",
+      "motos"
+    ],
+    "mortandad": [
+      "muert"
+    ],
+    "rareza": [
+      "raro",
+      "primera vez"
+    ]
+  },
+  "pruebas-grande": {
+    "bandada": [
+      "bandada",
+      "grupo grande",
+      "más de cien"
+    ],
+    "nido": [
+      "arreglando el nido",
+      "huevos",
+      "posible nido",
+      "pollos"
+    ],
+    "molestia": [
+      "perros",
+      "motos",
+      "música",
+      "dron"
+    ],
+    "mortandad": [
+      "muert",
+      "atropellada"
+    ],
+    "rareza": [
+      "raro",
+      "primera vez",
+      "no consta"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "estado": 200,
+  "cuerpo": {
+    "id": "pruebas-000002",
+    "object": "chat.completion",
+    "model": "pruebas-mini",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "reasoning": "Me piden : categoria , titular"
+        },
+        "finish_reason": "length"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 6,
+      "total_tokens": 28,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6
+      }
+    }
+  }
+}

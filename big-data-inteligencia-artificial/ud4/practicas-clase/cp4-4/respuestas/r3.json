@@ -1,0 +1,27 @@
+{
+  "estado": 200,
+  "cuerpo": {
+    "id": "pruebas-000007",
+    "object": "chat.completion",
+    "model": "pruebas-mini",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"categoria\": \"molestia\", \"titular\": \"Perros sueltos junto a la orilla\"}",
+          "reasoning": "Me piden: categoria, titular. El texto tiene 7 tokens. Busco palabras clave y decido: molestia. Repaso las etiquetas una a una: bandada, nido, molestia, mortandad, rareza. Lo compruebo otra vez antes de responder."
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 19,
+      "completion_tokens": 68,
+      "total_tokens": 87,
+      "completion_tokens_details": {
+        "reasoning_tokens": 46
+      }
+    }
+  }
+}

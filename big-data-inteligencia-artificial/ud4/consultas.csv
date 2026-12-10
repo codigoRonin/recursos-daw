@@ -1,0 +1,61 @@
+consulta_id,fecha,telecentro,canal,texto,contacto
+CON-001,2026-10-20,Uncastillo,formulario,Buenas tardes. Quiero saber si puedo usar la sala con el carné de la biblioteca. Gracias.,usuario29@example.org
+CON-002,2026-10-10,Biota,mostrador,Buenas tardes. No me ha llegado el certificado del curso que terminé en junio. Un saludo.,usuario15@example.org
+CON-003,2026-11-11,Uncastillo,formulario,Buenas tardes. Quiero apuntarme al taller de móviles para mayores. Muchas gracias de antemano.,usuario29@example.org
+CON-004,2026-10-07,Uncastillo,formulario,"Por favor, Se puede ir con menores a la sala por la tarde. Gracias. Podéis escribirme a blas12@example.org (Blas Longás).",usuario43@example.org
+CON-005,2026-12-06,Luna,formulario,Buenos días. Cuándo empieza el curso de hoja de cálculo. Gracias.,usuario65@example.org
+CON-006,2026-10-29,Sádaba,formulario,"Buenas tardes. A qué hora abre el telecentro los sábados. Un saludo. Soy Goyo Ezquerra, mi teléfono es el 600 555 067.",usuario36@example.org
+CON-007,2026-10-14,Sádaba,formulario,"He olvidado la contraseña del wifi del telecentro. Gracias. Soy Jacinto Sanz de Larrea, mi teléfono es el 600 555 064.",usuario03@example.org
+CON-008,2026-10-27,Sádaba,correo,Buenos días. Cuánto cuesta imprimir en color. Un saludo.,usuario24@example.org
+CON-009,2026-10-07,Tauste,formulario,"Por favor, Cuánto cuesta imprimir en color. Soy Angelines Burillo, mi teléfono es el 600 555 052.",usuario79@example.org
+CON-010,2026-10-20,Biota,formulario,"El ordenador 4 de la sala no enciende. Gracias. Soy Nieves Lacasta, mi teléfono es el 600 555 047.",usuario48@example.org
+CON-011,2026-12-11,Biota,mostrador,"Por favor, La impresora de la sala saca las hojas en blanco. Muchas gracias de antemano.",usuario26@example.org
+CON-012,2026-11-12,Biota,mostrador,Hola. Quiero descargar mi vida laboral y no sé por dónde empezar. Espero respuesta.,usuario73@example.org
+CON-013,2026-12-05,Uncastillo,mostrador,Buenos días. El escáner no envía el documento a mi correo. Un saludo. Podéis escribirme a angelines71@example.org (Angelines Burillo).,usuario10@example.org
+CON-014,2026-11-01,Luna,formulario,"Por favor, Un ordenador de la sala muestra un aviso de virus. Gracias.",usuario77@example.org
+CON-015,2026-11-07,Luna,mostrador,Buenas tardes. La impresora de la sala saca las hojas en blanco. Espero respuesta.,usuario64@example.org
+CON-016,2026-11-11,Biota,mostrador,"Por favor, Está abierto el telecentro en agosto. Muchas gracias de antemano.",usuario04@example.org
+CON-017,2026-10-16,Luna,formulario,"Por favor, Hoy he ido a las diez y estaba cerrado sin aviso. Espero respuesta. Soy Trini Longás, mi teléfono es el 600 555 091.",usuario32@example.org
+CON-018,2026-12-02,Luna,correo,Buenos días. Los auriculares del puesto 2 no se oyen y tengo una entrevista por videollamada ahora.,usuario79@example.org
+CON-019,2026-10-21,Uncastillo,mostrador,Buenos días. No consigo presentar la solicitud de la beca y el plazo acaba mañana. Muchas gracias de antemano.,usuario40@example.org
+CON-020,2026-10-13,Luna,mostrador,Hola. Necesito ayuda para pedir cita en la sede electrónica. Muchas gracias de antemano.,usuario54@example.org
+CON-021,2026-10-23,Tauste,formulario,"Necesito imprimir un billete y la impresora no responde, salgo de viaje en una hora. Un saludo.",usuario12@example.org
+CON-022,2026-10-01,Biota,correo,Hola. Los auriculares del puesto 2 no se oyen y tengo una entrevista por videollamada ahora. Gracias.,usuario55@example.org
+CON-023,2026-11-20,Tauste,mostrador,Hola. Hoy he ido a las diez y estaba cerrado sin aviso. Muchas gracias de antemano.,usuario87@example.org
+CON-024,2026-10-28,Ejea de los Caballeros,formulario,"Por favor, Hay plazas en el curso de comercio por internet.",usuario68@example.org
+CON-025,2026-10-05,Ejea de los Caballeros,correo,Hola. La tarjeta de socio no abre la puerta de la sala desde ayer. Gracias.,usuario21@example.org
+CON-026,2026-11-27,Ejea de los Caballeros,formulario,"Por favor, El certificado digital no aparece en el navegador de la sala. Muchas gracias de antemano. Podéis escribirme a jacinto28@example.org (Jacinto Longás).",usuario80@example.org
+CON-027,2026-11-10,Uncastillo,correo,Buenas tardes. La pantalla del puesto de la ventana parpadea.,usuario48@example.org
+CON-028,2026-10-22,Biota,correo,Buenas tardes. Quiero descargar mi vida laboral y no sé por dónde empezar. Espero respuesta.,usuario11@example.org
+CON-029,2026-10-21,Luna,correo,"Por favor, El certificado digital no aparece en el navegador de la sala. Espero respuesta.",usuario50@example.org
+CON-030,2026-11-08,Sádaba,correo,Buenas tardes. A qué hora abre el telecentro los sábados. Un saludo.,usuario44@example.org
+CON-031,2026-11-16,Tauste,mostrador,Buenas tardes. Un ordenador de la sala muestra un aviso de virus. Muchas gracias de antemano. Podéis escribirme a jacinto55@example.org (Jacinto Navascués).,usuario11@example.org
+CON-032,2026-11-08,Luna,formulario,"Por favor, No me deja entrar con mi usuario en los ordenadores de la sala y tengo que entregar un trabajo hoy.",usuario17@example.org
+CON-033,2026-10-07,Biota,formulario,No me deja entrar con mi usuario en los ordenadores de la sala y tengo que entregar un trabajo hoy. Un saludo.,usuario55@example.org
+CON-034,2026-11-10,Biota,correo,Buenas tardes. El escáner no envía el documento a mi correo. Gracias.,usuario44@example.org
+CON-035,2026-10-24,Luna,mostrador,Hola. No consigo presentar la solicitud de la beca y el plazo acaba mañana. Espero respuesta.,usuario52@example.org
+CON-036,2026-12-11,Biota,mostrador,"Buenos días. Quiero reservar la sala para una reunión de la asociación. Muchas gracias de antemano. Soy Nieves Burillo, mi teléfono es el 600 555 063.",usuario14@example.org
+CON-037,2026-11-22,Luna,correo,Hola. La página del trámite se queda en blanco al firmar y hoy es el último día. Un saludo.,usuario09@example.org
+CON-038,2026-11-20,Luna,mostrador,El teclado del ordenador 6 tiene teclas que no marcan. Espero respuesta.,usuario64@example.org
+CON-039,2026-11-04,Luna,correo,Se puede ir con menores a la sala por la tarde.,usuario50@example.org
+CON-040,2026-10-29,Sádaba,correo,Hola. He olvidado la contraseña del wifi del telecentro.,usuario16@example.org
+CON-041,2026-10-14,Uncastillo,correo,"Cuándo empieza el curso de hoja de cálculo. Un saludo. Soy Goyo Lacasta, mi teléfono es el 600 555 083.",usuario87@example.org
+CON-042,2026-11-25,Biota,formulario,"Por favor, Necesito ayuda para pedir cita en la sede electrónica. Gracias.",usuario02@example.org
+CON-043,2026-12-10,Luna,formulario,No me ha llegado el certificado del curso que terminé en junio. Gracias.,usuario66@example.org
+CON-044,2026-11-25,Tauste,formulario,"Por favor, Mi cuenta aparece bloqueada después de tres intentos. Gracias.",usuario52@example.org
+CON-045,2026-10-27,Ejea de los Caballeros,formulario,Buenos días. Mi cuenta aparece bloqueada después de tres intentos. Muchas gracias de antemano.,usuario45@example.org
+CON-046,2026-10-22,Luna,correo,Buenas tardes. La tarjeta de socio no abre la puerta de la sala desde ayer. Un saludo.,usuario68@example.org
+CON-047,2026-11-12,Luna,formulario,"Por favor, Se ha atascado el papel y no sé abrir la bandeja. Espero respuesta.",usuario50@example.org
+CON-048,2026-11-11,Luna,mostrador,"Por favor, El ordenador 4 de la sala no enciende. Muchas gracias de antemano. Podéis escribirme a pilarin61@example.org (Pilarín Longás).",usuario61@example.org
+CON-049,2026-11-24,Ejea de los Caballeros,formulario,El teclado del ordenador 6 tiene teclas que no marcan. Un saludo.,usuario19@example.org
+CON-050,2026-10-11,Biota,mostrador,Buenos días. Está abierto el telecentro en agosto. Muchas gracias de antemano.,usuario06@example.org
+CON-051,2026-10-10,Tauste,formulario,"Por favor, Se ha atascado el papel y no sé abrir la bandeja. Podéis escribirme a fermin81@example.org (Fermín Lacasta).",usuario75@example.org
+CON-052,2026-10-13,Ejea de los Caballeros,correo,"Buenos días. No puedo entrar al aula virtual del curso y el examen es esta tarde. Gracias. Soy Jacinto Longás, mi teléfono es el 600 555 023.",usuario64@example.org
+CON-053,2026-11-12,Uncastillo,mostrador,Quiero reservar la sala para una reunión de la asociación.,usuario29@example.org
+CON-054,2026-10-11,Sádaba,mostrador,"Buenas tardes. Quiero saber si puedo usar la sala con el carné de la biblioteca. Un saludo. Soy Ramiro Sanz de Larrea, mi teléfono es el 600 555 033.",usuario84@example.org
+CON-055,2026-10-13,Sádaba,correo,Buenas tardes. No puedo entrar al aula virtual del curso y el examen es esta tarde. Espero respuesta.,usuario29@example.org
+CON-056,2026-12-05,Luna,formulario,"Hay plazas en el curso de comercio por internet. Un saludo. Soy Anselmo Burillo, mi teléfono es el 600 555 090.",usuario29@example.org
+CON-057,2026-10-29,Luna,correo,"Quiero apuntarme al taller de móviles para mayores. Gracias. Soy Blas Sanz de Larrea, mi teléfono es el 600 555 060.",usuario46@example.org
+CON-058,2026-11-03,Ejea de los Caballeros,formulario,"Por favor, Necesito imprimir un billete y la impresora no responde, salgo de viaje en una hora. Gracias.",usuario08@example.org
+CON-059,2026-11-20,Ejea de los Caballeros,mostrador,"Hola. La pantalla del puesto de la ventana parpadea. Muchas gracias de antemano. Soy Trini Ezquerra, mi teléfono es el 600 555 097.",usuario13@example.org
+CON-060,2026-12-07,Sádaba,correo,La página del trámite se queda en blanco al firmar y hoy es el último día. Espero respuesta.,usuario08@example.org

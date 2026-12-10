@@ -1,0 +1,94 @@
+{
+  "etiquetas": [
+    "acceso",
+    "impresion",
+    "tramites",
+    "formacion",
+    "equipos",
+    "horarios"
+  ],
+  "clave_etiqueta": "tipo",
+  "pruebas-mini": {
+    "acceso": [
+      "contraseña",
+      "usuario"
+    ],
+    "impresion": [
+      "impr"
+    ],
+    "tramites": [
+      "solicitud",
+      "cita"
+    ],
+    "formacion": [
+      "curso"
+    ],
+    "equipos": [
+      "ordenador"
+    ],
+    "horarios": [
+      "abre",
+      "abierto"
+    ]
+  },
+  "pruebas-grande": {
+    "acceso": [
+      "contraseña",
+      "mi usuario",
+      "tarjeta de socio",
+      "carné"
+    ],
+    "impresion": [
+      "impresora",
+      "imprimir",
+      "escáner",
+      "papel"
+    ],
+    "tramites": [
+      "solicitud",
+      "sede electrónica",
+      "certificado digital",
+      "vida laboral",
+      "trámite"
+    ],
+    "formacion": [
+      "curso",
+      "taller"
+    ],
+    "equipos": [
+      "no enciende",
+      "pantalla",
+      "auriculares",
+      "teclado",
+      "virus"
+    ],
+    "horarios": [
+      "abre",
+      "abierto",
+      "reservar",
+      "menores"
+    ]
+  },
+  "prioridad_alta": [
+    "hoy",
+    "mañana",
+    "ahora",
+    "en una hora",
+    "esta tarde",
+    "virus",
+    "desde ayer"
+  ],
+  "prioridad_baja": [
+    "cuánto",
+    "cuándo",
+    "a qué hora",
+    "quiero saber",
+    "hay plazas",
+    "se puede",
+    "está abierto",
+    "apuntarme",
+    "parpadea",
+    "teclas",
+    "vida laboral"
+  ]
+}

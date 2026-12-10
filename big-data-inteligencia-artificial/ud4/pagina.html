@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Banco de tiempo — nuevo anuncio</title>
+</head>
+<body>
+  <h1>Nuevo anuncio</h1>
+  <form id="formulario">
+    <label for="texto">Escribe tu anuncio</label><br>
+    <textarea id="texto" rows="4" cols="60" required></textarea><br>
+    <button type="submit">Proponer categoría</button>
+  </form>
+  <p id="resultado" role="status"></p>
+  <script>
+    document.getElementById("formulario").addEventListener("submit", async (evento) => {
+      evento.preventDefault();
+      const respuesta = await fetch("/api/clasificar", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({texto: document.getElementById("texto").value}),
+      });
+      const datos = await respuesta.json();
+      document.getElementById("resultado").textContent = respuesta.ok
+        ? `Categoría propuesta: ${datos.categoria} · Titular: ${datos.titular}`
+        : `No se ha podido clasificar: ${datos.error}`;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+anuncio_id,texto,categoria
+ANU-002,"Puedo acompañar a hacer trámites al ayuntamiento. Me adapto al horario. Escribid a maruja80@example.org, soy Maruja Navascués.",papeleo
+ANU-005,"Me ofrezco para conversación en inglés una hora a la semana. Me adapto al horario. Escribid a ramiro63@example.org, soy Ramiro Ezquerra.",clases
+ANU-007,Me vendría bien que alguien se quede con mi padre dos mañanas mientras voy al médico.,cuidados
+ANU-010,"Puedo arreglar persianas, grifos que gotean y enchufes.",reparaciones
+ANU-012,"Ofrezco acompañar a una persona mayor a pasear por las tardes. A cambio de horas, claro. Preguntad por Blas Lacasta, teléfono 600 555 038.",cuidados
+ANU-015,Ofrezco acompañar a hacer trámites al ayuntamiento. Solo en mi localidad.,papeleo
+ANU-017,"Pido que me enseñen a pedir cita para renovar el carné. Mejor por las tardes. Preguntad por Angelines Lacasta, teléfono 600 555 089.",papeleo
+ANU-020,"Pido que me acerquen al mercado de los jueves, que no tengo coche. Tengo dos horas a la semana.",transporte
+ANU-022,"Me ofrezco para cuidar al perro de quien se vaya unos días fuera. Solo en mi localidad. Preguntad por Trini Burillo, teléfono 600 555 039.",cuidados
+ANU-025,"Pido que me enseñen a usar el móvil para pedir cita en el médico. A cambio de horas, claro.",clases
+ANU-027,Me vendría bien arreglar la valla del huerto y la caseta de las herramientas.,huerto
+ANU-030,"Me ofrezco para plantero de tomate y pimiento de casa, y enseñar a ponerlo. A cambio de horas, claro.",huerto
+ANU-032,"Me ofrezco para llevar en coche a quien tenga que ir al hospital de Zaragoza. Cualquier día menos el fin de semana. Preguntad por Angelines Navascués, teléfono 600 555 080.",transporte
+ANU-035,Me vendría bien llevar a mi madre al médico el martes por la mañana. Mejor por las tardes.,transporte
+ANU-037,Ofrezco recoger a dos críos del colegio y darles la merienda.,cuidados
+ANU-040,"Me ofrezco para enseñar a hacer la declaración de la renta por internet. Tengo dos horas a la semana. Preguntad por Pilarín Ezquerra, teléfono 600 555 024.",clases
+ANU-042,"Tengo tiempo y puedo coser bajos, cremalleras y botones.",reparaciones
+ANU-045,"Me ofrezco para arreglar persianas, grifos que gotean y enchufes. Mejor por las tardes.",reparaciones
+ANU-047,"Busco ayuda para pedir el certificado digital. Cualquier día menos el fin de semana. Escribid a trini39@example.org, soy Trini Burillo.",papeleo
+ANU-050,"Pido que me enseñen a pedir cita para renovar el carné. Tengo dos horas a la semana. Escribid a pilarin61@example.org, soy Pilarín Ezquerra.",papeleo
+ANU-052,"Pido que me acerquen al mercado de los jueves, que no tengo coche. A cambio de horas, claro.",transporte
+ANU-055,"Puedo reparar bicicletas y cambiar cubiertas. Cualquier día menos el fin de semana. Preguntad por Goyo Sanz de Larrea, teléfono 600 555 018.",reparaciones
+ANU-057,"Ofrezco cuidar al perro de quien se vaya unos días fuera. Solo en mi localidad. Preguntad por Ramiro Longás, teléfono 600 555 039.",cuidados
+ANU-060,"Pido que alguien mire la caldera, que hace ruido al encender. Mejor por las tardes. Escribid a angelines14@example.org, soy Angelines Longás.",reparaciones

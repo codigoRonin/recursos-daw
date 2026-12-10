@@ -1,0 +1,27 @@
+{
+  "estado": 200,
+  "cuerpo": {
+    "id": "pruebas-000001",
+    "object": "chat.completion",
+    "model": "pruebas-mini",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"categoria\": \"nido\", \"titular\": \"Nido de carricero con tres huevos entre los\"}",
+          "reasoning": "Me piden: categoria, titular. El texto tiene 10 tokens. Busco palabras clave y decido: nido. Repaso las etiquetas una a una: bandada, nido, molestia, mortandad, rareza. Lo compruebo otra vez antes de responder."
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 70,
+      "total_tokens": 92,
+      "completion_tokens_details": {
+        "reasoning_tokens": 46
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "etiquetas": [
+    "cuidados",
+    "reparaciones",
+    "clases",
+    "transporte",
+    "huerto",
+    "papeleo"
+  ],
+  "pruebas-mini": {
+    "cuidados": [
+      "cuidar",
+      "compañía"
+    ],
+    "reparaciones": [
+      "arreglar",
+      "reparar"
+    ],
+    "clases": [
+      "clases",
+      "enseñ"
+    ],
+    "transporte": [
+      "coche",
+      "llevar"
+    ],
+    "huerto": [
+      "huerto"
+    ],
+    "papeleo": [
+      "trámites",
+      "solicitudes"
+    ]
+  },
+  "pruebas-grande": {
+    "cuidados": [
+      "cuidar",
+      "compañía",
+      "acompañar a una persona",
+      "se quede con",
+      "merienda"
+    ],
+    "reparaciones": [
+      "arreglar persianas",
+      "reparar",
+      "montar",
+      "caldera",
+      "coser",
+      "grifos"
+    ],
+    "clases": [
+      "clases",
+      "conversación",
+      "usar el móvil",
+      "declaración de la renta"
+    ],
+    "transporte": [
+      "en coche",
+      "acerquen",
+      "viaje",
+      "furgoneta"
+    ],
+    "huerto": [
+      "huerto",
+      "almendras",
+      "plantero",
+      "pode",
+      "frutales"
+    ],
+    "papeleo": [
+      "trámites",
+      "solicitudes",
+      "carta del banco",
+      "certificado",
+      "renovar el carné"
+    ]
+  }
+}

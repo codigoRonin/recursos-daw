@@ -1,0 +1,25 @@
+consulta_id,texto,tipo,prioridad
+CON-001,Buenas tardes. Quiero saber si puedo usar la sala con el carné de la biblioteca. Gracias.,acceso,baja
+CON-003,Buenas tardes. Quiero apuntarme al taller de móviles para mayores. Muchas gracias de antemano.,formacion,baja
+CON-006,"Buenas tardes. A qué hora abre el telecentro los sábados. Un saludo. Soy Goyo Ezquerra, mi teléfono es el 600 555 067.",horarios,baja
+CON-008,Buenos días. Cuánto cuesta imprimir en color. Un saludo.,impresion,baja
+CON-011,"Por favor, La impresora de la sala saca las hojas en blanco. Muchas gracias de antemano.",impresion,normal
+CON-013,Buenos días. El escáner no envía el documento a mi correo. Un saludo. Podéis escribirme a angelines71@example.org (Angelines Burillo).,impresion,normal
+CON-016,"Por favor, Está abierto el telecentro en agosto. Muchas gracias de antemano.",horarios,baja
+CON-018,Buenos días. Los auriculares del puesto 2 no se oyen y tengo una entrevista por videollamada ahora.,equipos,alta
+CON-021,"Necesito imprimir un billete y la impresora no responde, salgo de viaje en una hora. Un saludo.",impresion,alta
+CON-023,Hola. Hoy he ido a las diez y estaba cerrado sin aviso. Muchas gracias de antemano.,horarios,normal
+CON-026,"Por favor, El certificado digital no aparece en el navegador de la sala. Muchas gracias de antemano. Podéis escribirme a jacinto28@example.org (Jacinto Longás).",tramites,normal
+CON-028,Buenas tardes. Quiero descargar mi vida laboral y no sé por dónde empezar. Espero respuesta.,tramites,baja
+CON-031,Buenas tardes. Un ordenador de la sala muestra un aviso de virus. Muchas gracias de antemano. Podéis escribirme a jacinto55@example.org (Jacinto Navascués).,equipos,alta
+CON-033,No me deja entrar con mi usuario en los ordenadores de la sala y tengo que entregar un trabajo hoy. Un saludo.,acceso,alta
+CON-036,"Buenos días. Quiero reservar la sala para una reunión de la asociación. Muchas gracias de antemano. Soy Nieves Burillo, mi teléfono es el 600 555 063.",horarios,normal
+CON-038,El teclado del ordenador 6 tiene teclas que no marcan. Espero respuesta.,equipos,baja
+CON-041,"Cuándo empieza el curso de hoja de cálculo. Un saludo. Soy Goyo Lacasta, mi teléfono es el 600 555 083.",formacion,baja
+CON-043,No me ha llegado el certificado del curso que terminé en junio. Gracias.,formacion,normal
+CON-046,Buenas tardes. La tarjeta de socio no abre la puerta de la sala desde ayer. Un saludo.,acceso,alta
+CON-048,"Por favor, El ordenador 4 de la sala no enciende. Muchas gracias de antemano. Podéis escribirme a pilarin61@example.org (Pilarín Longás).",equipos,normal
+CON-051,"Por favor, Se ha atascado el papel y no sé abrir la bandeja. Podéis escribirme a fermin81@example.org (Fermín Lacasta).",impresion,normal
+CON-053,Quiero reservar la sala para una reunión de la asociación.,horarios,normal
+CON-056,"Hay plazas en el curso de comercio por internet. Un saludo. Soy Anselmo Burillo, mi teléfono es el 600 555 090.",formacion,baja
+CON-058,"Por favor, Necesito imprimir un billete y la impresora no responde, salgo de viaje en una hora. Gracias.",impresion,alta
