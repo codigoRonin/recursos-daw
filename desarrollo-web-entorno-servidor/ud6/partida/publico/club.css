@@ -1,0 +1,8 @@
+body { font-family: system-ui, sans-serif; max-width: 46rem; margin: 1rem auto; padding: 0 1rem; }
+nav a { margin-right: 1rem; }
+.tarjeta { margin: .4rem 0; }
+.tarjeta em { margin-left: .5rem; }
+.aviso { background: #fff3cd; padding: .5rem; }
+label { display: block; margin-top: .5rem; }
+.error { color: #b00020; margin: .2rem 0; }
+header form, header span { display: inline; }
