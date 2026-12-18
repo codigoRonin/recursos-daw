@@ -1,0 +1,10 @@
+{
+ "PAR-001": "{\"anilla\": \"L3-8430\", \"ala_mm\": 61, \"gramos\": 9.0, \"edad\": \"joven\"}",
+ "PAR-004": "{\"anilla\": \"R9-6848\", \"ala_mm\": 76, \"gramos\": 76.0, \"edad\": \"joven\"}",
+ "PAR-008": "Aquí tienes el registro:\n{\"anilla\": \"T4-3672\", \"ala_mm\": 77, \"gramos\": 36.0, \"edad\": \"adulto\"}",
+ "PAR-013": "{\"anilla\": \"T9-7530\", \"ala_mm\": 86, \"gramos\": 41.0, \"edad\": \"joven\"}",
+ "PAR-017": "{\"anilla\": \"T6-1438\", \"ala_mm\": 71, \"gramos\": 15.0, \"edad\": \"adulto\", \"especie_cientifica\": \"Erithacus rubecula\"}",
+ "PAR-022": "{\"anilla\": \"L2-3563\", \"ala_mm\": 64, \"gramos\": \"no consta\", \"edad\": \"joven\"}",
+ "PAR-026": "{\"anilla\": \"N6-3678\", \"ala_mm\": 73, \"gramos\": 18.5, \"edad\": \"joven\"}",
+ "PAR-031": "{\"anilla\": \"R3-7571\", \"ala_mm\": 71, \"gramos\": 16.5, \"edad\": \"adulto\"}"
+}
