@@ -1,0 +1,15 @@
+{
+  "name": "ud7-api-club",
+  "private": true,
+  "type": "module",
+  "description": "API del Club de Montaña Os Ibones (datos de aula, ficticios)",
+  "scripts": {
+    "start": "node --env-file=.env --watch servidor.mjs",
+    "test": "node --env-file=.env --test --test-reporter=spec"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0",
+    "swagger-ui-express": "^5.0.1"
+  }
+}

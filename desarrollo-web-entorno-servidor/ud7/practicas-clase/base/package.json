@@ -1,0 +1,11 @@
+{
+  "name": "cuaderno-ud7-huertos",
+  "private": true,
+  "type": "module",
+  "description": "Cuaderno de prácticas de la UD7: la API de la Asociación de Huertos del Soto (datos de aula, ficticios)",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
