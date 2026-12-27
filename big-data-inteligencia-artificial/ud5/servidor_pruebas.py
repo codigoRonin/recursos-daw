@@ -2,8 +2,8 @@
 
 NO es un modelo: es un doble de pruebas. Imita la forma de la API de chat de una
 plataforma (mismas rutas, cabeceras y forma de respuesta que el de la UD4), pero sus
-respuestas están GRABADAS en respuestas_grabadas.json: las escribió una persona, con
-aciertos y con fallos puestos a propósito, para que practiques cómo se comprueban.
+respuestas están GRABADAS en respuestas_grabadas.json: están escritas a propósito
+para la práctica, con aciertos y con fallos, para que practiques cómo se comprueban.
 Ninguna es la respuesta de un modelo real. Sirve para trabajar sin red, sin gastar
 cuota y con salidas que se repiten.
 

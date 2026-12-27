@@ -11,7 +11,7 @@ Los programas de los apuntes **no están aquí**: cada uno viene entero en los a
 ## Programas de la unidad
 
 - `servidor_pruebas.py` — el **servidor de pruebas** de esta unidad: imita la API de una plataforma de modelos y contesta con las **respuestas grabadas** de `respuestas_grabadas.json`. **No es un modelo.** Se arranca con `python servidor_pruebas.py` y se para con Ctrl+C. Su clave, `clave-de-pruebas-ud5`, es pública a propósito.
-- `respuestas_grabadas.json` — las respuestas que reproduce el servidor de pruebas, para 24 notas y 3 etiquetas. Las escribió una persona, con aciertos y con fallos puestos a propósito: no son respuestas de ningún modelo.
+- `respuestas_grabadas.json` — las respuestas que reproduce el servidor de pruebas, para 24 notas y 3 etiquetas. Están escritas a propósito para la práctica, con aciertos y con fallos: no son respuestas de ningún modelo.
 - `comprobar_entorno.py` — comprueba el equipo, las bibliotecas, los ficheros, la configuración y si el destino responde. Con `--sonda`, solo el equipo y las bibliotecas.
 - `.env.example` — la configuración de ejemplo. Se copia como `.env`, que **no se sube nunca** a un repositorio. Empieza por punto: en un listado normal no se ve.
 

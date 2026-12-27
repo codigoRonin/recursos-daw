@@ -16,7 +16,7 @@ Estos ficheros se copian a la carpeta `ud4/` de tu repositorio de la unidad. Qu�
 ## Hilo de la unidad — banco de tiempo comarcal
 
 - `anuncios.csv` — 60 anuncios en texto libre de vecinos que ofrecen o piden ayuda por horas. Algunos llevan dentro del texto un nombre, un teléfono o un correo inventados: a efectos de la unidad son datos personales, y la unidad explica qué se hace con ellos antes de enviar el texto a una plataforma.
-- `anuncios_etiquetados.csv` — 24 de esos anuncios con su categoría puesta a mano.
+- `anuncios_etiquetados.csv` — 24 de esos anuncios con su categoría ya puesta.
 - `reglas_anuncios.json` — las reglas del servidor de pruebas para este caso.
 
 ## Actividad evaluativa — red comarcal de telecentros
