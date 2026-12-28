@@ -31,7 +31,7 @@ Luego, cada vez que se añadan recursos nuevos, actualiza tu copia con `git pull
 
 ## Sobre los datos
 
-Los conjuntos de datos de este repositorio son **ficticios**, creados para las clases. Los **lugares** que aparecen (localidades, comarcas) son reales, pero las personas, empresas e instituciones, así como las lecturas, registros y contactos, son **inventados** y no corresponden a nadie real. Algunos ficheros contienen errores a propósito (valores ausentes, duplicados, formatos mezclados): detectarlos y limpiarlos forma parte de las prácticas.
+Los conjuntos de datos de este repositorio son **ficticios**, creados para las clases. Los **lugares** que aparecen (localidades, comarcas) son reales, pero las personas, empresas e instituciones, así como las lecturas, registros y contactos, son **inventados** y no corresponden a nadie real. El fichero de municipios de la UD8 de servidor es distinto: son **datos abiertos reales**, y la ficha que lo acompaña dice de dónde salen y con qué licencia se usan. Algunos ficheros contienen errores a propósito (valores ausentes, duplicados, formatos mezclados): detectarlos y limpiarlos forma parte de las prácticas.
 
 Ningún fichero de este repositorio contiene datos personales reales.
 

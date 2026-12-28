@@ -1,0 +1,19 @@
+{
+  "producto": "Nomenclátor Geográfico de Municipios y Entidades de Población (NGMEP)",
+  "publica": "Instituto Geográfico Nacional y Centro Nacional de Información Geográfica",
+  "fecha": "2026",
+  "licencia": "CC-BY 4.0",
+  "direccion": "https://centrodedescargas.cnig.es/CentroDescargas/catalogo.do?Serie=NGMEN",
+  "atribucion": "Obra derivada de NGMEP 2026 CC-BY 4.0 ign.es",
+  "que_se_ha_quitado": "Solo están los municipios de Aragón (731 de 8132) y 8 de las 18 columnas. Los valores están como vienen.",
+  "columnas": [
+    "COD_INE",
+    "PROVINCIA",
+    "NOMBRE_ACTUAL",
+    "POBLACION_MUNI",
+    "SUPERFICIE",
+    "LONGITUD_ETRS89_REGCAN95",
+    "LATITUD_ETRS89_REGCAN95",
+    "ALTITUD"
+  ]
+}

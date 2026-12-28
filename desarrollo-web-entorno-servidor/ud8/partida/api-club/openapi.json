@@ -1,0 +1,159 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "API del Club de Montaña Os Ibones",
+    "description": "Las salidas del club y sus inscripciones. Datos de aula, ficticios.",
+    "version": "1"
+  },
+  "servers": [{ "url": "http://127.0.0.1:3001" }],
+  "components": {
+    "securitySchemes": {
+      "token": { "type": "http", "scheme": "bearer" }
+    },
+    "parameters": {
+      "id": { "name": "id", "in": "path", "required": true, "description": "El identificador de la salida", "schema": { "type": "integer", "minimum": 1 } }
+    },
+    "schemas": {
+      "Salida": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "nombre": { "type": "string" },
+          "fecha": { "type": "string", "format": "date" },
+          "dificultad": { "type": "string", "enum": ["baja", "media", "alta"] },
+          "plazas": { "type": "integer" },
+          "inscritos": { "type": "integer" }
+        }
+      },
+      "SalidaNueva": {
+        "type": "object",
+        "required": ["nombre", "fecha", "dificultad", "plazas"],
+        "properties": {
+          "nombre": { "type": "string", "minLength": 3, "maxLength": 80 },
+          "fecha": { "type": "string", "format": "date" },
+          "dificultad": { "type": "string", "enum": ["baja", "media", "alta"] },
+          "plazas": { "type": "integer", "minimum": 1, "maximum": 60 }
+        }
+      },
+      "Error": {
+        "type": "object",
+        "properties": {
+          "error": { "type": "string" },
+          "campos": { "type": "object", "additionalProperties": { "type": "string" } }
+        }
+      }
+    },
+    "responses": {
+      "Error": { "description": "No se ha hecho. El cuerpo dice por qué", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Error" } } } }
+    }
+  },
+  "paths": {
+    "/api/salidas": {
+      "get": {
+        "summary": "La lista de salidas, por fecha y de cinco en cinco",
+        "parameters": [
+          { "name": "dificultad", "in": "query", "schema": { "type": "string", "enum": ["baja", "media", "alta"] } },
+          { "name": "buscar", "in": "query", "description": "Un trozo del nombre", "schema": { "type": "string", "maxLength": 40 } },
+          { "name": "pagina", "in": "query", "schema": { "type": "integer", "minimum": 1, "default": 1 } }
+        ],
+        "responses": {
+          "200": {
+            "description": "Una página de la lista, con el total",
+            "content": { "application/json": { "schema": { "type": "object", "properties": {
+              "total": { "type": "integer" }, "pagina": { "type": "integer" }, "por_pagina": { "type": "integer" },
+              "datos": { "type": "array", "items": { "$ref": "#/components/schemas/Salida" } } } } } }
+          },
+          "400": { "$ref": "#/components/responses/Error" }
+        }
+      },
+      "post": {
+        "summary": "Crea una salida",
+        "security": [{ "token": [] }],
+        "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/SalidaNueva" } } } },
+        "responses": {
+          "201": { "description": "Creada. La cabecera Location dice dónde está", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Salida" } } } },
+          "400": { "$ref": "#/components/responses/Error" },
+          "401": { "$ref": "#/components/responses/Error" },
+          "403": { "$ref": "#/components/responses/Error" },
+          "422": { "$ref": "#/components/responses/Error" }
+        }
+      }
+    },
+    "/api/salidas/{id}": {
+      "parameters": [{ "$ref": "#/components/parameters/id" }],
+      "get": {
+        "summary": "Una salida",
+        "responses": {
+          "200": { "description": "La salida", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Salida" } } } },
+          "404": { "$ref": "#/components/responses/Error" }
+        }
+      },
+      "patch": {
+        "summary": "Cambia las plazas de una salida",
+        "security": [{ "token": [] }],
+        "requestBody": { "required": true, "content": { "application/json": { "schema": { "type": "object", "required": ["plazas"], "properties": { "plazas": { "type": "integer", "minimum": 1, "maximum": 60 } } } } } },
+        "responses": {
+          "200": { "description": "La salida, ya cambiada", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Salida" } } } },
+          "401": { "$ref": "#/components/responses/Error" },
+          "403": { "$ref": "#/components/responses/Error" },
+          "404": { "$ref": "#/components/responses/Error" },
+          "409": { "$ref": "#/components/responses/Error" },
+          "422": { "$ref": "#/components/responses/Error" }
+        }
+      },
+      "delete": {
+        "summary": "Borra una salida que no tiene inscripciones",
+        "security": [{ "token": [] }],
+        "responses": {
+          "204": { "description": "Borrada. Sin cuerpo" },
+          "401": { "$ref": "#/components/responses/Error" },
+          "403": { "$ref": "#/components/responses/Error" },
+          "404": { "$ref": "#/components/responses/Error" },
+          "409": { "$ref": "#/components/responses/Error" }
+        }
+      }
+    },
+    "/api/salidas/{id}/inscripciones": {
+      "parameters": [{ "$ref": "#/components/parameters/id" }],
+      "get": {
+        "summary": "Quién está apuntado a una salida",
+        "responses": {
+          "200": { "description": "La lista, con su total", "content": { "application/json": { "schema": { "type": "object", "properties": {
+            "total": { "type": "integer" },
+            "datos": { "type": "array", "items": { "type": "object", "properties": {
+              "usuario": { "type": "string" }, "nombre": { "type": "string" }, "apuntado_el": { "type": "string" } } } } } } } } },
+          "404": { "$ref": "#/components/responses/Error" }
+        }
+      },
+      "post": {
+        "summary": "Apunta a una persona a una salida",
+        "security": [{ "token": [] }],
+        "requestBody": { "required": true, "content": { "application/json": { "schema": { "type": "object", "required": ["usuario"], "properties": { "usuario": { "type": "string" } } } } } },
+        "responses": {
+          "201": { "description": "Apuntada", "content": { "application/json": { "schema": { "type": "object", "properties": { "salida_id": { "type": "integer" }, "usuario": { "type": "string" } } } } } },
+          "401": { "$ref": "#/components/responses/Error" },
+          "403": { "$ref": "#/components/responses/Error" },
+          "404": { "$ref": "#/components/responses/Error" },
+          "409": { "$ref": "#/components/responses/Error" },
+          "422": { "$ref": "#/components/responses/Error" }
+        }
+      }
+    },
+    "/api/salidas/{id}/inscripciones/{usuario}": {
+      "parameters": [
+        { "$ref": "#/components/parameters/id" },
+        { "name": "usuario", "in": "path", "required": true, "description": "El nombre de la cuenta", "schema": { "type": "string" } }
+      ],
+      "delete": {
+        "summary": "Da de baja a una persona de una salida",
+        "security": [{ "token": [] }],
+        "responses": {
+          "204": { "description": "Dada de baja. Sin cuerpo" },
+          "401": { "$ref": "#/components/responses/Error" },
+          "403": { "$ref": "#/components/responses/Error" },
+          "404": { "$ref": "#/components/responses/Error" }
+        }
+      }
+    }
+  }
+}

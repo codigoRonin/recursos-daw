@@ -1,0 +1,17 @@
+{
+  "name": "ud8-aplicacion-hibrida",
+  "private": true,
+  "type": "module",
+  "description": "La memoria de la temporada del Club de Montaña Os Ibones (datos de aula, ficticios)",
+  "scripts": {
+    "start": "node --env-file=.env --watch servidor.mjs",
+    "tiempo": "node --env-file=.env servicio-de-pruebas.mjs",
+    "lugares": "node construir-lugares.mjs",
+    "test": "node --env-file=.env --test --test-reporter=spec"
+  },
+  "dependencies": {
+    "axios": "^1.23.0",
+    "csv-parse": "^7.0.3",
+    "express": "^5.3.0"
+  }
+}

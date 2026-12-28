@@ -1,0 +1,2 @@
+# Los ficheros CSV se guardan como vienen: Git no les cambia los finales de línea
+*.csv -text

@@ -1,0 +1,11 @@
+{
+  "name": "cuaderno-ud8-huertos",
+  "private": true,
+  "type": "module",
+  "description": "Cuaderno de prácticas de la UD8: la Asociación de Huertos del Soto y las fuentes de fuera (datos de aula, ficticios)",
+  "dependencies": {
+    "axios": "^1.23.0",
+    "csv-parse": "^7.0.3",
+    "express": "^5.3.0"
+  }
+}

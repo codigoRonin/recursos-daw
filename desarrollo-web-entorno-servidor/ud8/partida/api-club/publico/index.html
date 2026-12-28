@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Calendario del club, desde la API</title>
+</head>
+<body>
+  <h1>Calendario del Club de Montaña Os Ibones</h1>
+  <p>
+    <label for="dificultad">Dificultad</label>
+    <select id="dificultad">
+      <option value="">Todas</option>
+      <option value="baja">Baja</option>
+      <option value="media">Media</option>
+      <option value="alta">Alta</option>
+    </select>
+  </p>
+  <p id="aviso" role="status"></p>
+  <ul id="lista"></ul>
+  <script type="module" src="calendario.js"></script>
+</body>
+</html>
